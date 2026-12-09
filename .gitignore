@@ -21,3 +21,7 @@ cn_dicts/temp.txt
 rime_console
 rime_deployer
 rime_patch
+
+!default.custom.yaml
+!double_pinyin_flypy.custom.yaml
+!weasel.custom.yaml

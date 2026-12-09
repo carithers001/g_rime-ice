@@ -1,0 +1,4 @@
+patch:
+  translator/preedit_format: []
+  switches/@0/reset: 1
+  switches/@1/reset: 1

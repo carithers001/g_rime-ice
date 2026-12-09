@@ -1,0 +1,17 @@
+customization:
+  distribution_code_name: Weasel
+  distribution_version: 0.17.4
+  generator: "Rime::SwitcherSettings"
+  modified_time: "Wed Dec  9 13:58:45 2026"
+  rime_version: 1.13.1
+patch:
+  schema_list:
+    - {schema: double_pinyin_flypy}
+  menu/page_size: 6
+  # 禁用shift切换中英
+  ascii_composer/switch_key/Shift_L: noop
+  ascii_composer/switch_key/Shift_R: noop
+  "key_binder/bindings/+":
+    - { when: has_menu, accept: comma, send: Page_Up }
+    - { when: has_menu, accept: period, send: Page_Down }
+    - { when: always, accept: Control+period, toggle: ascii_punct }

@@ -1,0 +1,16 @@
+patch:
+  # 候选框改为横排，更符合日常习惯
+  style/horizontal: true
+  # 中文时字符在候选框显示
+  style/inline_preedit: false
+
+  # 按软件进程名强制默认英文（按自己常用的软件增删）
+  app_options:
+    dingtalk.exe:
+      ascii_mode: false
+    powershell.exe:
+      ascii_mode: true
+    nvim.exe:
+      ascii_mode: true
+    git-bush.exe:
+      ascii_mode: true
